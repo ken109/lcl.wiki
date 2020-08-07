@@ -1,5 +1,6 @@
 # lclとは
 Laravel、WordPress、Djangoのローカル開発環境を容易に作成できるコマンドです。
+> ![example](https://raw.github.com/wiki/ken109/lcl/lcl-example.gif)
 
 # lclコマンドの使い方
 
