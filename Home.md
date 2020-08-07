@@ -1,3 +1,6 @@
+# lclとは
+Laravel、WordPress、Djangoのローカル開発環境を容易に作成できるコマンドです。
+
 # lclコマンドの使い方
 
 * lcl
